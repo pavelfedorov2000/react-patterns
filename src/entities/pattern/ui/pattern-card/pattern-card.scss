@@ -1,0 +1,28 @@
+@use '@shared/styles' as *;
+
+.pattern-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--color-accent);
+  }
+
+  &__title {
+    @include text(m);
+  }
+
+  &__description {
+    color: var(--color-text-secondary);
+
+    @include text(s);
+  }
+}

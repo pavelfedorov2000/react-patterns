@@ -1,0 +1,15 @@
+@use '@shared/styles' as *;
+
+.text {
+  color: var(--color-text);
+
+  @include text(m);
+
+  &--large {
+    @include text(l);
+  }
+
+  &--accent {
+    color: var(--color-accent);
+  }
+}

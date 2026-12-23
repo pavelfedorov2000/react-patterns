@@ -1,0 +1,1 @@
+export { HocDemo } from './ui';

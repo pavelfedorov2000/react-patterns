@@ -1,0 +1,26 @@
+.rating {
+  border: none;
+
+  &__star {
+    position: relative;
+    display: inline-block;
+    padding: 0 2px;
+    border-radius: 4px;
+    color: var(--color-accent);
+    font-size: 32px;
+    line-height: 40px;
+    cursor: pointer;
+
+    &:focus-within {
+      outline: 2px solid var(--color-accent);
+    }
+  }
+
+  // Радиокнопка скрыта, но остаётся доступной для клавиатуры и скринридера
+  &__input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+}

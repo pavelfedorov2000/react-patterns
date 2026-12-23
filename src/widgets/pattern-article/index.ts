@@ -1,0 +1,1 @@
+export { PatternArticle } from './ui';

@@ -1,0 +1,14 @@
+.select-trigger {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: left;
+  cursor: pointer;
+
+  &[aria-expanded='true'] {
+    border-color: var(--color-accent);
+  }
+}

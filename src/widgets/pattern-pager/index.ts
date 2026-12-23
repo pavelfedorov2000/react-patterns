@@ -1,0 +1,1 @@
+export { PatternPager } from './ui';

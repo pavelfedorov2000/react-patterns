@@ -1,0 +1,11 @@
+.pattern-source {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__files {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

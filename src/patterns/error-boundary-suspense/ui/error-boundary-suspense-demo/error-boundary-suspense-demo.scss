@@ -1,0 +1,11 @@
+.error-boundary-suspense-demo {
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &__error {
+    color: var(--color-error);
+  }
+}

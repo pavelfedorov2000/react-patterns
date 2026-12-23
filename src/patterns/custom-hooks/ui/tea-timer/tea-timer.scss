@@ -1,0 +1,11 @@
+.tea-timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+
+  &__progress {
+    width: 200px;
+    accent-color: var(--color-accent);
+  }
+}

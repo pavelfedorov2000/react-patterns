@@ -1,0 +1,19 @@
+.themed-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+
+  &--light {
+    background: var(--color-surface);
+    color: var(--color-text);
+  }
+
+  &--dark {
+    background: var(--color-text);
+    color: var(--color-surface);
+  }
+}

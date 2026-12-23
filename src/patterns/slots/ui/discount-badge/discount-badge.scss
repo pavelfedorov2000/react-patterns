@@ -1,0 +1,10 @@
+@use '@shared/styles' as *;
+
+.discount-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--color-accent-light);
+  color: var(--color-accent);
+
+  @include text(s);
+}

@@ -1,0 +1,17 @@
+@use '@shared/styles' as *;
+
+.pattern-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  &__title {
+    @include text(xl);
+  }
+
+  &__description {
+    color: var(--color-text-secondary);
+
+    @include text(m);
+  }
+}

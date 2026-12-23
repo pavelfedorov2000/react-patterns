@@ -1,0 +1,33 @@
+@use '@shared/styles' as *;
+
+.pattern-catalog {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__title {
+    @include text(l);
+  }
+
+  &__list {
+    display: grid;
+    gap: 16px;
+
+    @include responsive(
+      grid-template-columns,
+      (
+        tablet: repeat(2, 1fr),
+      )
+    );
+  }
+
+  &__card {
+    height: 100%;
+  }
+}

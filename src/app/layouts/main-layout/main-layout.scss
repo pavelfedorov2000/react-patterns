@@ -1,0 +1,28 @@
+@use '@shared/styles' as *;
+
+.main-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+
+  @include responsive(
+    padding,
+    (
+      tablet: 40px 32px,
+    )
+  );
+
+  &__nav {
+    position: sticky;
+    top: 24px;
+    flex: 0 0 240px;
+  }
+
+  &__content {
+    flex-grow: 1;
+    min-width: 0;
+  }
+}
